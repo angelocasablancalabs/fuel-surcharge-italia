@@ -1338,10 +1338,10 @@ export default function App() {
                     >
                       <option value="Mese Provvisorio" disabled={!labProvisional}>
                         {labProvisional
-                          ? `Mese in corso provvisorio (${labProvisional.title})`
-                          : "Mese in corso provvisorio (non disponibile)"}
+                          ? `Mensile provvisorio (${labProvisional.title})`
+                          : "Mensile provvisorio (non disponibile)"}
                       </option>
-                      <option value="Mese Storico">Mese (consolidato)</option>
+                      <option value="Mese Storico">Mensile consolidato</option>
                       <option value="Settimana">Settimana</option>
                       <option value="Valore Libero">Valore libero (manuale)</option>
                     </select>
