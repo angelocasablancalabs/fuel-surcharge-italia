@@ -1348,6 +1348,15 @@ export default function App() {
                   </div>
 
                   {/* Selettore Specifico Rilevazione */}
+                  {labEvalMode === "Mese Provvisorio" && labProvisional && (
+                    <div>
+                      <span className="block text-[11px] font-semibold text-slate-600 mb-1">
+                        Giorni coperti:
+                      </span>
+                      <DayProgressBar filled={labProvisional.coveredDays} total={labProvisional.totalDays} />
+                    </div>
+                  )}
+
                   {labEvalMode === "Mese Storico" && (
                     <div>
                       <label className="block text-[11px] font-semibold text-slate-600 mb-1">
