@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "MASE - Ministero dell'Ambiente e della Sicurezza Energetica (DGSAIE)",
-    "last_updated": "2026-12-01T11:05:33+00:00",
+    "last_updated": "2026-12-08T09:05:39+00:00",
     "product": "Gasolio auto",
     "unit": "EUR/L",
-    "weekly_count": 1106,
-    "monthly_count": 370,
+    "weekly_count": 1107,
+    "monthly_count": 371,
     "annual_count": 30
   },
   "annual_averages": {
@@ -3950,6 +3950,16 @@
       "iva": 0.4051,
       "mese": 10,
       "nome_mese": "Ottobre"
+    },
+    {
+      "anno": 2026,
+      "prezzo_pompa": 2.2034,
+      "imponibile": 1.8061,
+      "netto": 1.1612,
+      "accisa": 0.6449,
+      "iva": 0.3973,
+      "mese": 11,
+      "nome_mese": "Novembre"
     }
   ],
   "weekly_history": [
@@ -12800,6 +12810,14 @@
       "accisa": 0.6729,
       "iva": 0.3949,
       "data": "2026-11-30"
+    },
+    {
+      "prezzo_pompa": 2.1713,
+      "imponibile": 1.7798,
+      "netto": 1.1069,
+      "accisa": 0.6729,
+      "iva": 0.3916,
+      "data": "2026-12-07"
     }
   ]
 }
