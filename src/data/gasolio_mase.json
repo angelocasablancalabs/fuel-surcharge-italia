@@ -1,10 +1,10 @@
 {
   "metadata": {
     "source": "MASE - Ministero dell'Ambiente e della Sicurezza Energetica (DGSAIE)",
-    "last_updated": "2026-12-15T11:05:29+00:00",
+    "last_updated": "2026-12-22T10:35:34+00:00",
     "product": "Gasolio auto",
     "unit": "EUR/L",
-    "weekly_count": 1108,
+    "weekly_count": 1109,
     "monthly_count": 371,
     "annual_count": 30
   },
@@ -12826,6 +12826,14 @@
       "accisa": 0.6729,
       "iva": 0.3889,
       "data": "2026-12-14"
+    },
+    {
+      "prezzo_pompa": 2.1316,
+      "imponibile": 1.7472,
+      "netto": 1.0743,
+      "accisa": 0.6729,
+      "iva": 0.3844,
+      "data": "2026-12-21"
     }
   ]
 }
